@@ -1,0 +1,2092 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 488" width="1200" height="488" role="img" aria-labelledby="title desc">
+<title id="title">Contribution peaks · Goral Chawla</title>
+<desc id="desc">2025-12-14 to 2026-12-15. 177 GitHub contributions on 39 days. Peak 35 in a day. Each week forms one column and height follows the square root of the daily count.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#091827"/><stop offset=".54" stop-color="#34495a"/><stop offset="1" stop-color="#0a1724"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#ffce77"/><stop offset=".23" stop-color="#eb8554" stop-opacity=".9"/><stop offset=".73" stop-color="#b85b54" stop-opacity=".35"/><stop offset="1" stop-color="#b85b54" stop-opacity="0"/></radialGradient>
+<linearGradient id="rock" x2=".96" y2=".18"><stop stop-color="#17293c"/><stop offset="1" stop-color="#263e52"/></linearGradient>
+<linearGradient id="ground" x2="0" y2="1"><stop stop-color="#132636"/><stop offset="1" stop-color="#091723"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="488" rx="24"/></clipPath>
+<style>text{font-family:Arial,sans-serif;fill:#fff6e7}.month{font-size:16px;fill:#bed0d8}.label{font-size:15px;letter-spacing:2px;fill:#efbd88;font-weight:bold}.figure{font-size:31px;font-weight:bold}
+@media (prefers-reduced-motion:no-preference){.peak{animation:rise .85s cubic-bezier(.22,.75,.21,1) both}@keyframes rise{from{transform:scaleY(.04)}to{transform:scaleY(1)}}}</style>
+</defs><g clip-path="url(#frame)">
+<rect width="1200" height="488" fill="url(#sky)"/>
+<ellipse cx="760" cy="154" rx="510" ry="181" fill="url(#light)"/>
+<circle cx="760" cy="154" r="41" fill="#ffda95"/>
+<circle cx="593" cy="21" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="628" cy="108" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="1085" cy="91" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="393" cy="68" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="28" cy="56" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="931" cy="6" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="175" cy="127" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="40" cy="131" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="883" cy="91" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="421" cy="9" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="755" cy="44" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="442" cy="92" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="755" cy="72" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="643" cy="21" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="363" cy="123" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="916" cy="41" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="365" cy="136" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="1065" cy="50" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="234" cy="21" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="872" cy="9" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="564" cy="71" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="677" cy="27" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="590" cy="138" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="931" cy="140" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="529" cy="38" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="244" cy="126" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="672" cy="139" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="205" cy="98" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="920" cy="8" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="852" cy="100" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="332" cy="57" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="26" cy="56" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="116" cy="137" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="190" cy="88" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="772" cy="125" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="75" cy="19" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="954" cy="140" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="940" cy="75" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="187" cy="26" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="1083" cy="43" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="1113" cy="142" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="518" cy="25" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="337" cy="3" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="702" cy="106" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="845" cy="17" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="488" cy="139" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="870" cy="104" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="1140" cy="140" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="583" cy="27" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="285" cy="85" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="881" cy="63" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="160" cy="86" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="1109" cy="29" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="1148" cy="120" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="557" cy="1" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="772" cy="6" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="822" cy="52" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="61" cy="44" r="1.25" fill="#fff7e6" opacity=".5"/>
+<circle cx="920" cy="108" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="860" cy="70" r="0.95" fill="#fff7e6" opacity=".5"/>
+<circle cx="1104" cy="142" r="0.55" fill="#fff7e6" opacity=".5"/>
+<circle cx="1077" cy="136" r="0.95" fill="#fff7e6" opacity=".5"/>
+<polygon points="0,488 0,118 5,126 10,122 15,122 20,131 25,128 30,127 35,133 40,134 45,138 50,138 55,143 60,141 65,148 70,143 75,144 80,153 85,153 90,156 95,158 100,158 105,161 110,160 115,166 120,169 125,164 130,167 135,171 140,176 145,172 150,178 155,174 160,176 165,184 170,180 175,187 180,188 185,185 190,183 195,178 200,177 205,178 210,177 215,176 220,170 225,170 230,169 235,166 240,169 245,164 250,163 255,160 260,154 265,153 270,156 275,156 280,147 285,150 290,150 295,143 300,146 305,139 310,141 315,133 320,132 325,135 330,128 335,126 340,127 345,123 350,122 355,126 360,124 365,121 370,114 375,116 380,117 385,117 390,118 395,118 400,123 405,126 410,126 415,130 420,135 425,135 430,135 435,142 440,139 445,146 450,145 455,146 460,147 465,153 470,151 475,155 480,158 485,157 490,165 495,165 500,165 505,173 510,166 515,167 520,157 525,156 530,156 535,150 540,146 545,144 550,137 555,141 560,136 565,134 570,126 575,124 580,119 585,121 590,119 595,112 600,105 605,107 610,100 615,101 620,95 625,99 630,108 635,110 640,117 645,120 650,123 655,123 660,134 665,136 670,141 675,142 680,149 685,154 690,154 695,155 700,156 705,154 710,147 715,145 720,148 725,144 730,146 735,147 740,149 745,148 750,153 755,154 760,160 765,163 770,162 775,163 780,169 785,167 790,173 795,171 800,166 805,159 810,162 815,153 820,157 825,152 830,145 835,142 840,144 845,138 850,137 855,135 860,125 865,125 870,125 875,115 880,114 885,113 890,109 895,107 900,99 905,103 910,100 915,99 920,101 925,101 930,98 935,105 940,103 945,106 950,109 955,105 960,111 965,110 970,109 975,107 980,114 985,112 990,110 995,111 1000,113 1005,113 1010,120 1015,123 1020,121 1025,125 1030,119 1035,124 1040,124 1045,124 1050,129 1055,124 1060,123 1065,122 1070,124 1075,117 1080,115 1085,118 1090,115 1095,108 1100,112 1105,109 1110,102 1115,100 1120,102 1125,100 1130,97 1135,97 1140,90 1145,87 1150,89 1155,83 1160,85 1165,84 1170,82 1175,80 1180,72 1185,73 1190,68 1195,71 1200,67 1200,488" fill="#68505a"/>
+<polygon points="0,488 0,107 5,108 10,115 15,116 20,113 25,119 30,119 35,119 40,125 45,129 50,127 55,131 60,137 65,130 70,133 75,142 80,136 85,141 90,140 95,142 100,152 105,147 110,157 115,153 120,154 125,161 130,163 135,161 140,168 145,171 150,172 155,164 160,166 165,163 170,164 175,157 180,161 185,160 190,153 195,151 200,158 205,151 210,147 215,153 220,150 225,148 230,148 235,142 240,141 245,145 250,141 255,137 260,132 265,136 270,141 275,144 280,149 285,148 290,151 295,153 300,157 305,154 310,157 315,164 320,167 325,170 330,173 335,169 340,163 345,164 350,157 355,156 360,147 365,147 370,148 375,138 380,136 385,131 390,134 395,134 400,126 405,128 410,124 415,119 420,118 425,112 430,107 435,110 440,100 445,97 450,99 455,105 460,111 465,108 470,109 475,115 480,114 485,116 490,116 495,114 500,113 505,108 510,106 515,98 520,95 525,84 530,80 535,77 540,79 545,69 550,63 555,59 560,62 565,62 570,67 575,79 580,84 585,91 590,98 595,95 600,105 605,109 610,117 615,122 620,132 625,128 630,136 635,133 640,139 645,135 650,141 655,142 660,146 665,142 670,143 675,148 680,154 685,154 690,157 693,155 698,154 703,162 708,164 713,162 718,170 723,166 728,170 733,174 738,180 743,174 748,179 753,178 758,176 763,177 768,176 773,168 778,163 783,166 788,165 793,163 798,160 803,150 808,153 813,146 818,144 823,147 828,138 833,134 838,138 843,134 848,130 853,133 858,125 860,122 865,126 870,121 875,118 880,107 885,103 890,101 895,96 900,98 905,93 910,92 915,87 920,86 925,82 930,80 935,69 940,64 945,69 950,57 955,54 960,51 965,56 970,59 975,62 980,64 985,66 990,68 995,74 1000,80 1005,85 1010,89 1015,90 1020,90 1025,95 1030,97 1035,90 1040,90 1045,84 1050,77 1055,78 1060,75 1065,68 1070,71 1075,63 1080,63 1085,60 1090,53 1095,53 1100,42 1105,41 1110,36 1115,33 1120,36 1125,39 1130,41 1135,45 1140,50 1145,49 1150,58 1155,58 1160,65 1165,62 1170,66 1175,73 1180,80 1185,81 1190,85 1195,94 1200,94 1200,488" fill="url(#rock)"/>
+<path transform="translate(445 100) scale(1 1)" fill="#dd9670" d="M0 -2l12 13 9 4 9 18 16 14 -28 -14 -7 -11 2 8 -14 -14 6 2Z"/>
+<path transform="translate(445 100) scale(1 1)" fill="#62748a" d="M0 1l-17 19 -12 6 -27 29 28 -17 19 -20 -2 8Z"/>
+<path transform="translate(560 58) scale(1 1)" fill="#dd9670" d="M0 -2l12 13 9 4 9 18 16 14 -28 -14 -7 -11 2 8 -14 -14 6 2Z"/>
+<path transform="translate(560 58) scale(1 1)" fill="#62748a" d="M0 1l-17 19 -12 6 -27 29 28 -17 19 -20 -2 8Z"/>
+<path transform="translate(965 51) scale(-1 1)" fill="#dd9670" d="M0 -2l12 13 9 4 9 18 16 14 -28 -14 -7 -11 2 8 -14 -14 6 2Z"/>
+<path transform="translate(965 51) scale(-1 1)" fill="#62748a" d="M0 1l-17 19 -12 6 -27 29 28 -17 19 -20 -2 8Z"/>
+<path transform="translate(1120 32) scale(-1 1)" fill="#dd9670" d="M0 -2l12 13 9 4 9 18 16 14 -28 -14 -7 -11 2 8 -14 -14 6 2Z"/>
+<path transform="translate(1120 32) scale(-1 1)" fill="#62748a" d="M0 1l-17 19 -12 6 -27 29 28 -17 19 -20 -2 8Z"/>
+<polygon points="0,488 0,156 5,160 10,156 15,158 20,164 25,165 30,166 35,169 40,170 45,168 50,176 55,176 60,180 65,177 70,180 75,187 80,185 85,186 90,190 95,194 100,193 105,198 110,194 115,195 120,194 125,196 130,197 135,192 140,193 145,194 150,189 155,190 160,186 165,182 170,187 175,182 180,182 185,183 190,176 195,181 200,172 205,178 210,174 215,172 220,169 225,176 230,176 235,181 240,181 245,181 250,180 255,184 260,190 265,190 270,191 275,191 280,194 285,197 290,197 295,201 300,207 305,204 310,207 315,212 320,211 325,218 330,215 335,215 340,222 345,227 350,221 355,227 360,217 365,215 370,213 375,213 380,209 385,208 390,209 395,203 400,202 405,198 410,197 415,197 420,197 425,195 430,187 435,190 440,190 445,182 450,183 455,185 460,185 465,184 470,185 475,191 480,191 485,193 490,193 495,193 500,197 505,195 510,200 515,198 520,200 525,202 530,205 535,205 540,207 545,202 550,210 555,206 560,213 565,208 570,213 575,213 580,214 585,218 590,220 595,220 600,222 605,220 610,222 615,222 620,225 625,228 630,232 635,225 640,221 645,223 650,219 655,219 660,219 665,212 670,210 675,209 680,211 685,207 690,205 695,204 700,196 705,200 710,194 715,189 720,191 725,185 730,187 735,182 740,179 745,180 750,177 755,178 760,173 765,174 770,169 775,167 780,161 785,164 790,167 795,168 800,166 805,168 810,173 815,169 820,170 825,174 830,171 835,178 840,174 845,182 850,181 855,176 860,183 865,179 870,184 875,187 880,188 885,185 890,187 895,188 900,189 905,185 910,176 915,174 920,175 925,173 930,164 935,163 940,158 945,163 950,159 955,151 960,146 965,144 970,147 975,144 980,140 985,136 990,136 995,127 1000,131 1005,130 1010,125 1015,127 1020,127 1025,122 1030,123 1035,122 1040,120 1045,116 1050,118 1055,114 1060,113 1065,112 1070,110 1075,112 1080,109 1085,114 1090,111 1095,104 1100,109 1105,103 1110,104 1115,104 1120,101 1125,102 1130,97 1135,97 1140,101 1145,98 1150,97 1155,94 1160,93 1165,93 1170,87 1175,94 1180,88 1185,84 1190,83 1195,85 1200,84 1200,488" fill="#172d40"/>
+<polygon points="0,488 0,170 5,173 10,174 15,176 20,177 25,176 30,179 35,183 40,183 45,184 50,187 55,188 60,186 65,190 70,193 75,194 80,193 85,197 90,195 95,198 100,201 105,204 110,205 115,205 120,207 125,207 130,210 135,210 140,210 145,215 150,213 155,215 160,218 165,218 170,217 175,216 180,216 185,218 190,214 195,217 200,216 205,215 210,214 215,213 220,211 225,213 230,210 235,212 240,211 245,209 250,210 255,207 260,207 265,206 270,207 275,204 280,207 285,205 290,203 295,202 300,201 305,203 310,205 315,208 320,210 325,210 330,211 335,216 340,217 345,220 350,219 355,224 360,224 365,226 370,228 375,232 380,233 385,235 390,238 395,240 400,241 405,245 410,246 415,244 420,243 425,242 430,244 435,240 440,238 445,238 450,238 455,234 460,235 465,236 470,234 475,232 480,232 485,229 490,229 495,227 500,227 505,224 510,223 515,223 520,221 525,221 530,222 535,218 540,219 545,217 550,217 555,215 560,216 565,213 570,213 575,212 580,215 585,216 590,215 595,215 600,215 605,218 610,216 615,221 620,221 625,219 630,221 635,220 640,222 645,222 650,225 655,224 660,227 665,228 670,226 675,226 680,230 685,228 690,226 695,226 700,225 705,222 710,223 715,219 720,220 725,217 730,217 735,213 740,214 745,212 750,212 755,208 760,207 765,208 770,204 775,204 780,205 785,202 790,201 795,198 800,196 805,198 810,196 815,193 820,193 825,191 830,189 835,188 840,186 845,186 850,187 855,184 860,184 865,185 870,184 875,186 880,184 885,185 890,183 895,183 900,185 905,183 910,184 915,183 920,182 925,184 930,184 935,183 940,185 945,184 950,183 955,182 960,184 965,184 970,182 975,184 980,181 985,182 990,181 995,182 1000,183 1005,180 1010,183 1015,183 1020,180 1025,182 1030,183 1035,181 1040,180 1045,177 1050,176 1055,177 1060,173 1065,173 1070,171 1075,172 1080,170 1085,168 1090,169 1095,166 1100,163 1105,165 1110,164 1115,160 1120,161 1125,160 1130,158 1135,158 1140,156 1145,155 1150,154 1155,154 1160,152 1165,151 1170,149 1175,146 1180,144 1185,145 1190,144 1195,141 1200,141 1200,488" fill="url(#ground)"/>
+<path transform="translate(1086 168.98) scale(0.25)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(259 231.87) scale(0.68)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1118 160.74) scale(0.95)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(303 223.79) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(450 217.5) scale(0.95)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(136 239.48) scale(0.38)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(27 231.11) scale(0.53)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(411 228.23) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(64 229.52) scale(0.42)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(37 235.41) scale(0.45)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(786 200.98) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1177 155.60999999999999) scale(0.70)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(520 217.6) scale(0.28)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(304 223.72) scale(0.75)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1060 161.8) scale(1.00)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1112 160.16) scale(0.90)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(51 234.43) scale(0.55)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1165 160.45) scale(1.00)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(967 175.31) scale(1.07)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1004 175.72) scale(0.68)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(303 228.79) scale(0.82)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(681 206.32999999999998) scale(0.45)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(670 207.1) scale(0.68)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(3 244.79) scale(0.85)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(597 219.20999999999998) scale(0.85)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(884 190.12) scale(0.88)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(492 219.56) scale(0.25)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(959 167.87) scale(0.38)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(118 238.74) scale(0.25)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(28 240.04) scale(0.35)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(960 176.8) scale(0.80)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(344 226.92) scale(0.78)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1119 152.67) scale(0.62)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1017 161.81) scale(0.23)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1064 165.51999999999998) scale(1.07)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(415 218.95) scale(0.60)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(210 224.3) scale(0.60)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(149 226.57) scale(0.68)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(914 173.01999999999998) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(973 171.89) scale(0.30)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1082 160.26) scale(0.47)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(816 192.88) scale(0.62)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(146 234.78) scale(1.05)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(142 228.06) scale(0.28)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(214 237.02) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1029 162.97) scale(0.85)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(739 204.26999999999998) scale(0.65)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(983 174.19) scale(1.10)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(877 183.60999999999999) scale(0.78)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(202 228.86) scale(0.47)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(447 225.71) scale(1.00)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1010 174.3) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(4 245.72) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(257 234.01) scale(0.53)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(174 228.82) scale(0.42)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(821 185.53) scale(0.72)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1028 168.04) scale(0.70)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(951 180.43) scale(1.07)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(891 185.63) scale(0.57)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(616 216.88) scale(1.07)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1017 172.81) scale(0.30)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(711 199.23) scale(0.82)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(394 231.42) scale(0.60)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(262 227.66) scale(0.75)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(863 178.59) scale(0.95)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(921 177.52999999999997) scale(0.88)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(845 194.85) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1028 173.04) scale(0.23)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1194 150.42) scale(0.78)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1188 150.83999999999997) scale(0.90)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(914 181.01999999999998) scale(0.88)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(922 177.45999999999998) scale(1.00)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(947 177.70999999999998) scale(0.93)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(781 194.32999999999998) scale(0.72)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(593 208.49) scale(0.97)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(136 234.48) scale(0.45)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(178 227.54) scale(0.80)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(306 227.57999999999998) scale(0.33)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(984 175.12) scale(0.42)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(162 235.66) scale(0.23)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(698 200.14) scale(1.05)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(278 224.54) scale(1.05)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(673 205.89) scale(0.25)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(191 231.63) scale(0.38)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(7 231.51) scale(0.82)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(455 230.15) scale(0.70)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1103 166.79) scale(0.65)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(931 171.82999999999998) scale(0.90)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1030 167.89999999999998) scale(1.05)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(406 221.57999999999998) scale(0.53)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(760 195.8) scale(0.97)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1130 150.89999999999998) scale(0.45)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1171 147.02999999999997) scale(0.33)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(118 235.74) scale(0.65)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(121 232.53) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(513 222.09) scale(0.62)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(459 228.87) scale(0.40)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(891 180.63) scale(1.05)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1119 162.67) scale(0.68)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(26 242.18) scale(0.97)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(811 197.23) scale(0.88)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(482 216.26) scale(0.53)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(662 213.66) scale(0.72)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(100 240.0) scale(0.62)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(33 236.69) scale(1.00)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(639 205.26999999999998) scale(0.70)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(17 230.81) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1105 159.64999999999998) scale(0.35)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(1129 151.97) scale(1.02)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<path transform="translate(535 217.55) scale(0.50)" d="M0 -40L-6 -23H-3L-9 -12H-5L-12 0H12L5 -12H9L3 -23H6Z" fill="#102334"/>
+<text class="label" x="47" y="45">GITHUB  /  ACTIVITY</text>
+<text x="44" y="106" style="font:italic 56px Georgia,serif;letter-spacing:-2px">Contribution peaks</text>
+<g transform="translate(1048.7 207.0)"><title>2026-12-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1029.3 208.8)"><title>2026-12-06 · 19</title>
+<g class="peak" style="animation-delay:459ms">
+<path fill="#b35c3d" d="M0 0l10 11v-88.1l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-88.1l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -88.1l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1010.0 210.5)"><title>2026-11-29 · 2</title>
+<g class="peak" style="animation-delay:450ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(990.6 212.2)"><title>2026-11-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(971.3 214.0)"><title>2026-11-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(952.0 215.7)"><title>2026-11-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(932.6 217.4)"><title>2026-11-01 · 1</title>
+<g class="peak" style="animation-delay:414ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(913.3 219.2)"><title>2026-10-25 · 1</title>
+<g class="peak" style="animation-delay:405ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(893.9 220.9)"><title>2026-10-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(874.6 222.6)"><title>2026-10-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(855.3 224.3)"><title>2026-10-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(835.9 226.1)"><title>2026-09-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(816.6 227.8)"><title>2026-09-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(797.2 229.5)"><title>2026-09-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(777.9 231.3)"><title>2026-09-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(758.6 233.0)"><title>2026-08-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(739.2 234.7)"><title>2026-08-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(719.9 236.4)"><title>2026-08-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(700.5 238.2)"><title>2026-08-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(681.2 239.9)"><title>2026-08-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(661.9 241.6)"><title>2026-07-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(642.5 243.4)"><title>2026-07-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(623.2 245.1)"><title>2026-07-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(603.8 246.8)"><title>2026-07-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(584.5 248.6)"><title>2026-06-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(565.2 250.3)"><title>2026-06-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(545.8 252.0)"><title>2026-06-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(526.5 253.8)"><title>2026-06-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(507.2 255.5)"><title>2026-05-31 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(487.8 257.2)"><title>2026-05-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(468.5 258.9)"><title>2026-05-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(449.1 260.7)"><title>2026-05-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(429.8 262.4)"><title>2026-05-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(410.5 264.1)"><title>2026-04-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(391.1 265.9)"><title>2026-04-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(371.8 267.6)"><title>2026-04-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(352.4 269.3)"><title>2026-04-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(333.1 271.1)"><title>2026-03-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(313.8 272.8)"><title>2026-03-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(294.4 274.5)"><title>2026-03-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(275.1 276.2)"><title>2026-03-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(255.7 278.0)"><title>2026-03-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(236.4 279.7)"><title>2026-02-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(217.1 281.4)"><title>2026-02-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(197.7 283.2)"><title>2026-02-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(178.4 284.9)"><title>2026-02-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(159.0 286.6)"><title>2026-01-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(139.7 288.4)"><title>2026-01-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(120.4 290.1)"><title>2026-01-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(101.0 291.8)"><title>2026-01-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(81.7 293.5)"><title>2025-12-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(62.3 295.3)"><title>2025-12-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(43.0 297.0)"><title>2025-12-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1059.7 219.0)"><title>2026-12-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1040.3 220.8)"><title>2026-12-07 · 1</title>
+<g class="peak" style="animation-delay:459ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1021.0 222.5)"><title>2026-11-30 · 1</title>
+<g class="peak" style="animation-delay:450ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1001.6 224.2)"><title>2026-11-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(982.3 226.0)"><title>2026-11-16 · 2</title>
+<g class="peak" style="animation-delay:432ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(963.0 227.7)"><title>2026-11-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(943.6 229.4)"><title>2026-11-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(924.3 231.2)"><title>2026-10-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(904.9 232.9)"><title>2026-10-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(885.6 234.6)"><title>2026-10-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(866.3 236.3)"><title>2026-10-05 · 2</title>
+<g class="peak" style="animation-delay:378ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(846.9 238.1)"><title>2026-09-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(827.6 239.8)"><title>2026-09-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(808.2 241.5)"><title>2026-09-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(788.9 243.3)"><title>2026-09-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(769.6 245.0)"><title>2026-08-31 · 10</title>
+<g class="peak" style="animation-delay:333ms">
+<path fill="#b35c3d" d="M0 0l10 11v-66.7l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-66.7l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -66.7l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(750.2 246.7)"><title>2026-08-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(730.9 248.4)"><title>2026-08-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(711.5 250.2)"><title>2026-08-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(692.2 251.9)"><title>2026-08-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(672.9 253.6)"><title>2026-07-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(653.5 255.4)"><title>2026-07-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(634.2 257.1)"><title>2026-07-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(614.8 258.8)"><title>2026-07-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(595.5 260.6)"><title>2026-06-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(576.2 262.3)"><title>2026-06-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(556.8 264.0)"><title>2026-06-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(537.5 265.8)"><title>2026-06-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(518.2 267.5)"><title>2026-06-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(498.8 269.2)"><title>2026-05-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(479.5 270.9)"><title>2026-05-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(460.1 272.7)"><title>2026-05-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(440.8 274.4)"><title>2026-05-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(421.5 276.1)"><title>2026-04-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(402.1 277.9)"><title>2026-04-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(382.8 279.6)"><title>2026-04-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(363.4 281.3)"><title>2026-04-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(344.1 283.1)"><title>2026-03-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(324.8 284.8)"><title>2026-03-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(305.4 286.5)"><title>2026-03-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(286.1 288.2)"><title>2026-03-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(266.7 290.0)"><title>2026-03-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(247.4 291.7)"><title>2026-02-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(228.1 293.4)"><title>2026-02-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(208.7 295.2)"><title>2026-02-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(189.4 296.9)"><title>2026-02-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(170.0 298.6)"><title>2026-01-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(150.7 300.4)"><title>2026-01-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(131.4 302.1)"><title>2026-01-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(112.0 303.8)"><title>2026-01-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(92.7 305.5)"><title>2025-12-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(73.3 307.3)"><title>2025-12-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(54.0 309.0)"><title>2025-12-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1070.7 231.0)"><title>2026-12-15 · 17</title>
+<g class="peak" style="animation-delay:468ms">
+<path fill="#b35c3d" d="M0 0l10 11v-83.9l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-83.9l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -83.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1051.3 232.8)"><title>2026-12-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1032.0 234.5)"><title>2026-12-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1012.6 236.2)"><title>2026-11-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(993.3 238.0)"><title>2026-11-17 · 2</title>
+<g class="peak" style="animation-delay:432ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(974.0 239.7)"><title>2026-11-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(954.6 241.4)"><title>2026-11-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(935.3 243.2)"><title>2026-10-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(915.9 244.9)"><title>2026-10-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(896.6 246.6)"><title>2026-10-13 · 2</title>
+<g class="peak" style="animation-delay:387ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(877.3 248.3)"><title>2026-10-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(857.9 250.1)"><title>2026-09-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(838.6 251.8)"><title>2026-09-22 · 1</title>
+<g class="peak" style="animation-delay:360ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(819.2 253.5)"><title>2026-09-15 · 1</title>
+<g class="peak" style="animation-delay:351ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(799.9 255.3)"><title>2026-09-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(780.6 257.0)"><title>2026-09-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(761.2 258.7)"><title>2026-08-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(741.9 260.4)"><title>2026-08-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(722.5 262.2)"><title>2026-08-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(703.2 263.9)"><title>2026-08-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(683.9 265.6)"><title>2026-07-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(664.5 267.4)"><title>2026-07-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(645.2 269.1)"><title>2026-07-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(625.8 270.8)"><title>2026-07-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(606.5 272.6)"><title>2026-06-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(587.2 274.3)"><title>2026-06-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(567.8 276.0)"><title>2026-06-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(548.5 277.8)"><title>2026-06-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(529.2 279.5)"><title>2026-06-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(509.8 281.2)"><title>2026-05-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(490.5 282.9)"><title>2026-05-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(471.1 284.7)"><title>2026-05-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(451.8 286.4)"><title>2026-05-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(432.5 288.1)"><title>2026-04-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(413.1 289.9)"><title>2026-04-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(393.8 291.6)"><title>2026-04-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(374.4 293.3)"><title>2026-04-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(355.1 295.1)"><title>2026-03-31 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(335.8 296.8)"><title>2026-03-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(316.4 298.5)"><title>2026-03-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(297.1 300.2)"><title>2026-03-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(277.7 302.0)"><title>2026-03-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(258.4 303.7)"><title>2026-02-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(239.1 305.4)"><title>2026-02-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(219.7 307.2)"><title>2026-02-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(200.4 308.9)"><title>2026-02-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(181.0 310.6)"><title>2026-01-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(161.7 312.4)"><title>2026-01-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(142.4 314.1)"><title>2026-01-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(123.0 315.8)"><title>2026-01-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(103.7 317.5)"><title>2025-12-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(84.3 319.3)"><title>2025-12-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(65.0 321.0)"><title>2025-12-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1062.3 244.8)"><title>2026-12-09 · 1</title>
+<g class="peak" style="animation-delay:459ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1043.0 246.5)"><title>2026-12-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1023.6 248.2)"><title>2026-11-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1004.3 250.0)"><title>2026-11-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(985.0 251.7)"><title>2026-11-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(965.6 253.4)"><title>2026-11-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(946.3 255.2)"><title>2026-10-28 · 1</title>
+<g class="peak" style="animation-delay:405ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(926.9 256.9)"><title>2026-10-21 · 1</title>
+<g class="peak" style="animation-delay:396ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(907.6 258.6)"><title>2026-10-14 · 1</title>
+<g class="peak" style="animation-delay:387ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(888.3 260.3)"><title>2026-10-07 · 1</title>
+<g class="peak" style="animation-delay:378ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(868.9 262.1)"><title>2026-09-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(849.6 263.8)"><title>2026-09-23 · 2</title>
+<g class="peak" style="animation-delay:360ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(830.2 265.5)"><title>2026-09-16 · 2</title>
+<g class="peak" style="animation-delay:351ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(810.9 267.3)"><title>2026-09-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(791.6 269.0)"><title>2026-09-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(772.2 270.7)"><title>2026-08-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(752.9 272.4)"><title>2026-08-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(733.5 274.2)"><title>2026-08-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(714.2 275.9)"><title>2026-08-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(694.9 277.6)"><title>2026-07-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(675.5 279.4)"><title>2026-07-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(656.2 281.1)"><title>2026-07-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(636.8 282.8)"><title>2026-07-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(617.5 284.6)"><title>2026-07-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(598.2 286.3)"><title>2026-06-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(578.8 288.0)"><title>2026-06-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(559.5 289.8)"><title>2026-06-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(540.2 291.5)"><title>2026-06-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(520.8 293.2)"><title>2026-05-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(501.5 294.9)"><title>2026-05-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(482.1 296.7)"><title>2026-05-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(462.8 298.4)"><title>2026-05-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(443.5 300.1)"><title>2026-04-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(424.1 301.9)"><title>2026-04-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(404.8 303.6)"><title>2026-04-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(385.4 305.3)"><title>2026-04-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(366.1 307.1)"><title>2026-04-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(346.8 308.8)"><title>2026-03-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(327.4 310.5)"><title>2026-03-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(308.1 312.2)"><title>2026-03-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(288.7 314.0)"><title>2026-03-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(269.4 315.7)"><title>2026-02-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(250.1 317.4)"><title>2026-02-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(230.7 319.2)"><title>2026-02-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(211.4 320.9)"><title>2026-02-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(192.0 322.6)"><title>2026-01-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(172.7 324.4)"><title>2026-01-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(153.4 326.1)"><title>2026-01-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(134.0 327.8)"><title>2026-01-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(114.7 329.5)"><title>2025-12-31 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(95.3 331.3)"><title>2025-12-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(76.0 333.0)"><title>2025-12-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1073.3 256.8)"><title>2026-12-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1054.0 258.5)"><title>2026-12-03 · 3</title>
+<g class="peak" style="animation-delay:450ms">
+<path fill="#784331" d="M0 0l10 11v-41.0l-10 -11Z"/>
+<path fill="#cf8051" d="M10 11l17.8 -1.6v-41.0l-17.8 1.6Z"/>
+<path fill="#ffd090" d="M0 -41.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1034.6 260.2)"><title>2026-11-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1015.3 262.0)"><title>2026-11-19 · 1</title>
+<g class="peak" style="animation-delay:432ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(996.0 263.7)"><title>2026-11-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(976.6 265.4)"><title>2026-11-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(957.3 267.1)"><title>2026-10-29 · 2</title>
+<g class="peak" style="animation-delay:405ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(937.9 268.9)"><title>2026-10-22 · 1</title>
+<g class="peak" style="animation-delay:396ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(918.6 270.6)"><title>2026-10-15 · 1</title>
+<g class="peak" style="animation-delay:387ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(899.3 272.3)"><title>2026-10-08 · 2</title>
+<g class="peak" style="animation-delay:378ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(879.9 274.1)"><title>2026-10-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(860.6 275.8)"><title>2026-09-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(841.2 277.5)"><title>2026-09-17 · 1</title>
+<g class="peak" style="animation-delay:351ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(821.9 279.3)"><title>2026-09-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(802.6 281.0)"><title>2026-09-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(783.2 282.7)"><title>2026-08-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(763.9 284.4)"><title>2026-08-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(744.5 286.2)"><title>2026-08-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(725.2 287.9)"><title>2026-08-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(705.9 289.6)"><title>2026-07-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(686.5 291.4)"><title>2026-07-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(667.2 293.1)"><title>2026-07-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(647.8 294.8)"><title>2026-07-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(628.5 296.6)"><title>2026-07-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(609.2 298.3)"><title>2026-06-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(589.8 300.0)"><title>2026-06-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(570.5 301.8)"><title>2026-06-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(551.2 303.5)"><title>2026-06-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(531.8 305.2)"><title>2026-05-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(512.5 306.9)"><title>2026-05-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(493.1 308.7)"><title>2026-05-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(473.8 310.4)"><title>2026-05-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(454.5 312.1)"><title>2026-04-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(435.1 313.9)"><title>2026-04-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(415.8 315.6)"><title>2026-04-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(396.4 317.3)"><title>2026-04-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(377.1 319.1)"><title>2026-04-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(357.8 320.8)"><title>2026-03-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(338.4 322.5)"><title>2026-03-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(319.1 324.2)"><title>2026-03-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(299.7 326.0)"><title>2026-03-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(280.4 327.7)"><title>2026-02-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(261.1 329.4)"><title>2026-02-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(241.7 331.2)"><title>2026-02-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(222.4 332.9)"><title>2026-02-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(203.0 334.6)"><title>2026-01-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(183.7 336.4)"><title>2026-01-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(164.4 338.1)"><title>2026-01-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(145.0 339.8)"><title>2026-01-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(125.7 341.5)"><title>2026-01-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(106.3 343.3)"><title>2025-12-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(87.0 345.0)"><title>2025-12-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1084.3 268.8)"><title>2026-12-11 · 1</title>
+<g class="peak" style="animation-delay:459ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1065.0 270.5)"><title>2026-12-04 · 2</title>
+<g class="peak" style="animation-delay:450ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1045.6 272.2)"><title>2026-11-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1026.3 274.0)"><title>2026-11-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1007.0 275.7)"><title>2026-11-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(987.6 277.4)"><title>2026-11-06 · 1</title>
+<g class="peak" style="animation-delay:414ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(968.3 279.1)"><title>2026-10-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(948.9 280.9)"><title>2026-10-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(929.6 282.6)"><title>2026-10-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(910.3 284.3)"><title>2026-10-09 · 2</title>
+<g class="peak" style="animation-delay:378ms">
+<path fill="#285861" d="M0 0l10 11v-35.3l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-35.3l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -35.3l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(890.9 286.1)"><title>2026-10-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(871.6 287.8)"><title>2026-09-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(852.2 289.5)"><title>2026-09-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(832.9 291.3)"><title>2026-09-11 · 3</title>
+<g class="peak" style="animation-delay:342ms">
+<path fill="#784331" d="M0 0l10 11v-41.0l-10 -11Z"/>
+<path fill="#cf8051" d="M10 11l17.8 -1.6v-41.0l-17.8 1.6Z"/>
+<path fill="#ffd090" d="M0 -41.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(813.6 293.0)"><title>2026-09-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(794.2 294.7)"><title>2026-08-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(774.9 296.4)"><title>2026-08-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(755.5 298.2)"><title>2026-08-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(736.2 299.9)"><title>2026-08-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(716.9 301.6)"><title>2026-07-31 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(697.5 303.4)"><title>2026-07-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(678.2 305.1)"><title>2026-07-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(658.8 306.8)"><title>2026-07-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(639.5 308.6)"><title>2026-07-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(620.2 310.3)"><title>2026-06-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(600.8 312.0)"><title>2026-06-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(581.5 313.8)"><title>2026-06-12 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(562.2 315.5)"><title>2026-06-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(542.8 317.2)"><title>2026-05-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(523.5 318.9)"><title>2026-05-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(504.1 320.7)"><title>2026-05-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(484.8 322.4)"><title>2026-05-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(465.5 324.1)"><title>2026-05-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(446.1 325.9)"><title>2026-04-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(426.8 327.6)"><title>2026-04-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(407.4 329.3)"><title>2026-04-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(388.1 331.1)"><title>2026-04-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(368.8 332.8)"><title>2026-03-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(349.4 334.5)"><title>2026-03-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(330.1 336.2)"><title>2026-03-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(310.7 338.0)"><title>2026-03-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(291.4 339.7)"><title>2026-02-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(272.1 341.4)"><title>2026-02-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(252.7 343.2)"><title>2026-02-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(233.4 344.9)"><title>2026-02-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(214.0 346.6)"><title>2026-01-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(194.7 348.4)"><title>2026-01-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(175.4 350.1)"><title>2026-01-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(156.0 351.8)"><title>2026-01-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(136.7 353.5)"><title>2026-01-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(117.3 355.3)"><title>2025-12-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(98.0 357.0)"><title>2025-12-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1095.3 280.8)"><title>2026-12-12 · 14</title>
+<g class="peak" style="animation-delay:459ms">
+<path fill="#b35c3d" d="M0 0l10 11v-77.0l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-77.0l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -77.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1076.0 282.5)"><title>2026-12-05 · 35</title>
+<g class="peak" style="animation-delay:450ms">
+<path fill="#b35c3d" d="M0 0l10 11v-116.0l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-116.0l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -116.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1056.6 284.2)"><title>2026-11-28 · 32</title>
+<g class="peak" style="animation-delay:441ms">
+<path fill="#b35c3d" d="M0 0l10 11v-111.4l-10 -11Z"/>
+<path fill="#ffa75d" d="M10 11l17.8 -1.6v-111.4l-17.8 1.6Z"/>
+<path fill="#fff1c8" d="M0 -111.4l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(1037.3 286.0)"><title>2026-11-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(1018.0 287.7)"><title>2026-11-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(998.6 289.4)"><title>2026-11-07 · 1</title>
+<g class="peak" style="animation-delay:414ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(979.3 291.1)"><title>2026-10-31 · 1</title>
+<g class="peak" style="animation-delay:405ms">
+<path fill="#285861" d="M0 0l10 11v-27.9l-10 -11Z"/>
+<path fill="#428988" d="M10 11l17.8 -1.6v-27.9l-17.8 1.6Z"/>
+<path fill="#8bcccb" d="M0 -27.9l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(959.9 292.9)"><title>2026-10-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(940.6 294.6)"><title>2026-10-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(921.3 296.3)"><title>2026-10-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(901.9 298.1)"><title>2026-10-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(882.6 299.8)"><title>2026-09-26 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(863.2 301.5)"><title>2026-09-19 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(843.9 303.3)"><title>2026-09-12 · 3</title>
+<g class="peak" style="animation-delay:342ms">
+<path fill="#784331" d="M0 0l10 11v-41.0l-10 -11Z"/>
+<path fill="#cf8051" d="M10 11l17.8 -1.6v-41.0l-17.8 1.6Z"/>
+<path fill="#ffd090" d="M0 -41.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g></g>
+<g transform="translate(824.6 305.0)"><title>2026-09-05 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(805.2 306.7)"><title>2026-08-29 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(785.9 308.4)"><title>2026-08-22 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(766.5 310.2)"><title>2026-08-15 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(747.2 311.9)"><title>2026-08-08 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(727.9 313.6)"><title>2026-08-01 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(708.5 315.4)"><title>2026-07-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(689.2 317.1)"><title>2026-07-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(669.8 318.8)"><title>2026-07-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(650.5 320.6)"><title>2026-07-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(631.2 322.3)"><title>2026-06-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(611.8 324.0)"><title>2026-06-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(592.5 325.8)"><title>2026-06-13 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(573.2 327.5)"><title>2026-06-06 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(553.8 329.2)"><title>2026-05-30 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(534.5 330.9)"><title>2026-05-23 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(515.1 332.7)"><title>2026-05-16 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(495.8 334.4)"><title>2026-05-09 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(476.5 336.1)"><title>2026-05-02 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(457.1 337.9)"><title>2026-04-25 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(437.8 339.6)"><title>2026-04-18 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(418.4 341.3)"><title>2026-04-11 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(399.1 343.1)"><title>2026-04-04 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(379.8 344.8)"><title>2026-03-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(360.4 346.5)"><title>2026-03-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(341.1 348.2)"><title>2026-03-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(321.7 350.0)"><title>2026-03-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(302.4 351.7)"><title>2026-02-28 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(283.1 353.4)"><title>2026-02-21 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(263.7 355.2)"><title>2026-02-14 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(244.4 356.9)"><title>2026-02-07 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(225.0 358.6)"><title>2026-01-31 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(205.7 360.4)"><title>2026-01-24 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(186.4 362.1)"><title>2026-01-17 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(167.0 363.8)"><title>2026-01-10 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(147.7 365.5)"><title>2026-01-03 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(128.3 367.3)"><title>2025-12-27 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<g transform="translate(109.0 369.0)"><title>2025-12-20 · 0</title>
+<path fill="#142634" d="M0 0l10 11v-3.0l-10 -11Z"/>
+<path fill="#243b4b" d="M10 11l17.8 -1.6v-3.0l-17.8 1.6Z"/>
+<path fill="#385364" d="M0 -3.0l17.8 -1.6 10 11 -17.8 1.6Z"/>
+</g>
+<text class="month" x="159" y="405" text-anchor="middle">Jan</text>
+<text class="month" x="255" y="396" text-anchor="middle">Feb</text>
+<text class="month" x="333" y="389" text-anchor="middle">Mar</text>
+<text class="month" x="410" y="382" text-anchor="middle">Apr</text>
+<text class="month" x="487" y="375" text-anchor="middle">May</text>
+<text class="month" x="584" y="366" text-anchor="middle">Jun</text>
+<text class="month" x="662" y="360" text-anchor="middle">Jul</text>
+<text class="month" x="739" y="353" text-anchor="middle">Aug</text>
+<text class="month" x="836" y="344" text-anchor="middle">Sep</text>
+<text class="month" x="913" y="337" text-anchor="middle">Oct</text>
+<text class="month" x="1010" y="328" text-anchor="middle">Nov</text>
+<text class="month" x="1087" y="322" text-anchor="middle">Dec</text>
+<path d="M44 423H1156" stroke="#385061"/>
+<text x="44" y="464" class="figure">177</text><text x="114" y="461" class="label">CONTRIBUTIONS</text>
+<text x="395" y="464" class="figure">39</text><text x="447" y="461" class="label">ACTIVE DAYS</text>
+<text x="697" y="464" class="figure">35</text><text x="749" y="461" class="label">BEST DAY</text>
+<text class="month" x="1156" text-anchor="end" y="461">Dec 2025 – Dec 2026</text></g></svg>

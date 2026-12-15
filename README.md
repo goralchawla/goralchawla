@@ -19,6 +19,8 @@ I built a campus Q&A portal where students can ask questions under an alias. [Co
 **[ProcessLens](https://github.com/Jainabhi90/processlens)** · Next.js, TypeScript<br>
 I redesigned the analytics workspace and connected it to live datasets. When an analyst switches workbooks, the app clears the previous case and remembers the new selection. [My four merged pull requests ↗](https://goralchawla-portfolio.vercel.app/projects/processlens/#summit)
 
+<a href="https://github.com/goralchawla?tab=overview#year-list-container"><img src="./assets/peaks.svg" width="100%" alt="Contribution peaks, an alpine 3D chart of my GitHub contributions over the past year"></a>
+
 ## Field notes
 
 - [Building the mountain road](https://github.com/goralchawla/Portfolio/blob/main/assets/js/motion.js) · How I tied the SUV’s speed and steering to the bends in the road.
