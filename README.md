@@ -9,9 +9,9 @@
 ## Selected work
 
 <p align="center">
-  <a href="https://goralchawla-portfolio.vercel.app/projects/pseudo-connect/"><img width="32%" src="./assets/glacier.jpg" alt="Glacier Peak · Pseudo Connect case study"></a>
-  <a href="https://goralchawla-portfolio.vercel.app/projects/processlens/"><img width="32%" src="./assets/ember.jpg" alt="Ember Peak · ProcessLens case study"></a>
-  <a href="https://goralchawla-portfolio.vercel.app/projects/firstping/"><img width="32%" src="https://goralchawla-portfolio.vercel.app/projects/firstping/cover.svg" alt="Pine Pass · FirstPing illustrated product concept"></a>
+  <a href="https://goralchawla-portfolio.vercel.app/projects/pseudo-connect/"><img width="49%" src="./assets/glacier.jpg" alt="Glacier Peak · Pseudo Connect case study"></a>
+  <a href="https://goralchawla-portfolio.vercel.app/projects/processlens/"><img width="49%" src="./assets/ember.jpg" alt="Ember Peak · ProcessLens case study"></a>
+  <a href="https://goralchawla-portfolio.vercel.app/projects/firstping/"><img width="49%" src="https://goralchawla-portfolio.vercel.app/projects/firstping/cover.svg" alt="Pine Pass · FirstPing illustrated product concept"></a>
 </p>
 
 **[Pseudo Connect](https://github.com/goralchawla/pseudo-connect)** · Python, Flask, SQLite<br>
